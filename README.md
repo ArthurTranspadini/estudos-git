@@ -6,6 +6,7 @@ Aprender git do 0 junto à documentação GIT com o arquivo Pro-git para a concl
 
 - [x] Aprendizado de git inicial e MARKDOWN
 - [ ] Término do programa completo e fim dos estudos
+- [x] Ortografia corrigida
 
 ``` Até agora o repositório há apenas anotações do estudo sem objetivo definido, ou seja, qualquer informação aqui pode ser ignorada por enquanto, caso alguém acesse.  ```
 
