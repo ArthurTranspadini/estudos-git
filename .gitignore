@@ -4,3 +4,5 @@
 node_modules/
 # Ignorar a pasta logs
 logs/ 
+# Ignorar segredo
+segredo.txt
